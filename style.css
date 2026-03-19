@@ -1,0 +1,250 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+nav {
+    background-color: black;
+    height: 70px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+h2 {
+    color: white;
+
+}
+
+.ota {
+    display: flex;
+    justify-content: center;
+
+    gap: 30px;
+}
+
+.ota a {
+    color: rgba(255, 255, 255, 1);
+}
+
+input {
+    width: 300px;
+    height: 50px;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+
+}
+
+.icons img {
+    position: relative;
+    right: 30px;
+}
+
+.head_img {
+    background: url(head_img.jpg) no-repeat center/cover;
+    height: 300px;
+
+}
+
+.text {
+    color: white;
+    position: relative;
+    bottom: 250px;
+    left: 135px;
+}
+
+.tugma {
+    padding: 15px;
+    background-color: rgb(7, 149, 7);
+    color: black;
+    border: none;
+    position: relative;
+    left: 140px;
+    bottom: 190px;
+    cursor: pointer;
+}
+
+.for {
+    text-align: center;
+    color: black;
+    position: relative;
+    bottom: 100px;
+}
+
+.card {
+    width: 290px;
+    background: #fbf9f9;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    height: 302px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    bottom: 40px;
+}
+
+body {
+    background-color: rgb(229, 225, 225);
+}
+
+.gofa {
+    width: 290px;
+    height: 163px;
+}
+
+.text_3 {
+    color: black;
+    text-align: center;
+    position: relative;
+    top: 30px;
+    font-size: 20px;
+}
+
+.cardslar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+}
+
+.carde {
+    width: 290px;
+    background: #fbf9f9;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    height: 302px;
+}
+
+.carde:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+}
+
+.more {
+    text-align: center;
+    position: relative;
+    bottom: 20px;
+}
+
+.cardslarbek {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    top: 30px;
+}
+
+.carden {
+    width: 290px;
+    background: #fbf9f9;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    height: 302px;
+}
+
+.carden:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+}
+
+.omse {
+    text-align: center;
+    position: relative;
+    top: 10px;
+}
+
+.baby {
+    width: 1350px;
+    background: #fbf9f9;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    height: 351px;
+    margin: auto;
+    position: relative;
+    top: 60px;
+}
+.baby:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+}
+.mame{
+    width: 705px;
+    height: 351px;
+}
+.admin{
+    color:  #67B900;
+    font-size: 45px;
+    position: relative;
+    z-index: 1;
+    left: 800px;
+    bottom: 330px;
+}
+.uron{
+    padding: 20px;
+    background-color:  #76B900;
+    border: none;
+    color: black;
+    position: relative;
+    z-index: 4;
+    left: 880px;
+    bottom: 20px;
+    cursor: pointer;
+}
+.nefr{
+    width: 1350px;
+    background: #fbf9f9;
+    border-radius: 6px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    height: 220px;
+    margin: auto;
+    position: relative;
+    top: 60px;
+}
+.nefr{
+    transform: translateY(-5px);
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+}
+.vivo{
+    width: 250px;
+    height: 100px;
+    position: relative;
+    left: 50px;
+    top: 60px;
+}
+.yozuvbek{
+    position: relative;
+    left: 1100px;
+    font-size: 22px;
+}
